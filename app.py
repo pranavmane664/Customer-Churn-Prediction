@@ -12,7 +12,7 @@ st.set_page_config(
 
 # Load Data
 df = pd.read_csv("customer_churn.csv")
-saved_data = joblib.load("models/churn_model.pkl")
+saved_data = joblib.load("churn_model.pkl")
 
 model = saved_data["model"]
 model_name = saved_data["model_name"]
