@@ -5,6 +5,3 @@ numpy
 plotly
 scikit-learn
 joblib
-
-run to powershell 
-py -m streamlit run app.py
