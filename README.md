@@ -54,3 +54,12 @@ Press `Ctrl + C` in the terminal.
 
 ### 3. Customer Prediction
 ![Customer Prediction](Predict%20Customer%20Page.png)
+
+## 👨‍💻 Author
+
+**Pranav Pradip Mane**
+
+**GitHub:** [pranavmane664](https://github.com/pranavmane664)
+
+BCA Graduate | Python | SQL | Data Analytics | Machine Learning
+
