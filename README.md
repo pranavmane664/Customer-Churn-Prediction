@@ -31,20 +31,6 @@ Run this command:
 py -m streamlit run app.py
 ```
 
-### Step 5: Open the Dashboard
-
-Open this URL in your browser:
-
-```text
-http://localhost:8501
-```
-
-The Customer Churn Prediction Dashboard will open.
-
-### Stop the Application
-
-Press `Ctrl + C` in the terminal.
-
 
 ## 👨‍💻 Author
 
