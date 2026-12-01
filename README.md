@@ -1,7 +1,7 @@
 
-## 🚀 Live Project
+## 🚀 Live Dashboard
 
-🔗 **[View Live Customer Churn Prediction Dashboard](https://customer-churn-prediction-dkfogfskjwen9aapp44g9u4.streamlit.app/)**
+[Click Here to View Live Customer Churn Prediction Dashboard](PASTE_YOUR_STREAMLIT_LIVE_URL_HERE)
 
 
 ## How to Run the Project
